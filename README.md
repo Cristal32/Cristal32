@@ -85,9 +85,9 @@
 
 <p align="center">
     <img width=390 src="https://github-readme-streak-stats.herokuapp.com/?user=Cristal32&theme=default&hide_border=false" alt="Cristal32's GitHub Streak" />
-    <img width=390 src="https://github-readme-stats.vercel.app/api?username=Cristal32" alt="Cristal32's GitHub Stats" /> 
+    <img width=390 src="https://github-stats-extended.vercel.app/api?username=Cristal32" alt="Cristal32's GitHub Stats" /> 
     <br />
-    <img width=390 src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cristal32&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Cristal32's Top Languages" />
+    <img width=390 src="https://github-stats-extended.vercel.app/api/top-langs/?username=Cristal32&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Cristal32's Top Languages" />
 </p>
 
 <p align="center">
